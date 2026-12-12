@@ -1,25 +1,90 @@
 {
- "greet": ["Oi, Isabela! Que alegria te ver aqui! Eu sou a sua guerreira do K-pop. Bora montar o visual mais incrível do mundo?"],
- "voz": ["Oba! Voltei a falar com você, Isabela!"],
- "hair": ["Uau! Amei esse cabelo, Isabela! Ficou digno de videoclipe!", "Penteado novo, energia nova! Você arrasa, Isabela!", "Esse cabelo vai brilhar muito nos holofotes!"],
- "hairColor": ["Que cor linda! Isabela, você tem olho de estilista!", "Essa cor de cabelo é puro K-pop!", "Uau! Agora eu combino com as luzes do palco!"],
- "eyes": ["Olhar de quem vai vencer qualquer monstro!", "Com esses olhos, ninguém me segura, Isabela!"],
- "eyeColor": ["Meus olhos agora brilham como estrelas!", "Que cor de olhos incrível, Isabela!"],
- "mouth": ["Hihi! Gostei dessa expressão!", "Fighting, Isabela! Hwaiting!"],
- "makeup": ["Maquiagem de palco pronta! Brilho garantido!", "Isabela, você é maquiadora de idol profissional!"],
- "skin": ["Pronta para o show!", "Linda do jeitinho que eu sou!"],
- "outfit": ["Que roupa poderosa! Isabela, você é uma estilista de verdade!", "Esse look é perfeito para a turnê mundial!", "Agora eu tô pronta pra dançar e lutar ao mesmo tempo!"],
- "c1": ["Essa cor ficou demais em mim!", "Ótima escolha de cor, Isabela!"],
- "c2": ["O detalhe fez toda a diferença!", "Brilho extra, na medida certa!"],
- "c3": ["Combina com tudo!", "Calçado novo, passo de dança novo!"],
- "shoes": ["Com esse calçado, eu danço a coreografia inteirinha!", "Isabela, agora eu consigo pular até o telhado!"],
- "weapon": ["Arma escolhida! Os monstros que se cuidem!", "Com isso aqui, eu protejo todos os fãs, Isabela!", "Poder e estilo na mesma mão!"],
- "acc": ["Esse acessório deixou tudo mais especial!", "Detalhe de diva! Obrigada, Isabela!"],
- "bg": ["Que cenário lindo! Vamos gravar o clipe aqui?", "Esse lugar é perfeito pra um show, Isabela!"],
- "power": ["Poder de idol, ativado! Vai, Isabela!", "Eu sinto a energia dos fãs! Obrigada, Isabela!", "Isabela, juntas, nós somos imbatíveis!"],
- "save": ["Entrei pra sua equipe! Obrigada, Isabela!", "Mais uma guerreira na equipe da Isabela!"],
- "rand": ["Surpresa! Gostou de mim, Isabela?", "Tcharam! Visual novinho pra você, Isabela!"],
- "undo": ["Voltei como eu estava!"],
+ "greet": [
+  "Oi, Isabela! Que alegria te ver aqui! Eu sou a sua guerreira do K-pop. Bora montar o visual mais incrível do mundo?"
+ ],
+ "voz": [
+  "Oba! Voltei a falar com você, Isabela!"
+ ],
+ "hair": [
+  "Uau! Amei esse cabelo, Isabela! Ficou digno de videoclipe!",
+  "Penteado novo, energia nova! Você arrasa, Isabela!",
+  "Esse cabelo vai brilhar muito nos holofotes!"
+ ],
+ "hairColor": [
+  "Que cor linda! Isabela, você tem olho de estilista!",
+  "Essa cor de cabelo é puro K-pop!",
+  "Uau! Agora eu combino com as luzes do palco!"
+ ],
+ "eyes": [
+  "Olhar de quem vai vencer qualquer monstro!",
+  "Com esses olhos, ninguém me segura, Isabela!"
+ ],
+ "eyeColor": [
+  "Meus olhos agora brilham como estrelas!",
+  "Que cor de olhos incrível, Isabela!"
+ ],
+ "mouth": [
+  "Hihi! Gostei dessa expressão!",
+  "Fighting, Isabela! Hwaiting!"
+ ],
+ "makeup": [
+  "Maquiagem de palco pronta! Brilho garantido!",
+  "Isabela, você é maquiadora de idol profissional!"
+ ],
+ "skin": [
+  "Pronta para o show!",
+  "Linda do jeitinho que eu sou!"
+ ],
+ "outfit": [
+  "Que roupa poderosa! Isabela, você é uma estilista de verdade!",
+  "Esse look é perfeito para a turnê mundial!",
+  "Agora eu tô pronta pra dançar e lutar ao mesmo tempo!"
+ ],
+ "c1": [
+  "Essa cor ficou demais em mim!",
+  "Ótima escolha de cor, Isabela!"
+ ],
+ "c2": [
+  "O detalhe fez toda a diferença!",
+  "Brilho extra, na medida certa!"
+ ],
+ "c3": [
+  "Combina com tudo!",
+  "Calçado novo, passo de dança novo!"
+ ],
+ "shoes": [
+  "Com esse calçado, eu danço a coreografia inteirinha!",
+  "Isabela, agora eu consigo pular até o telhado!"
+ ],
+ "weapon": [
+  "Arma escolhida! Os monstros que se cuidem!",
+  "Com isso aqui, eu protejo todos os fãs, Isabela!",
+  "Poder e estilo na mesma mão!"
+ ],
+ "acc": [
+  "Esse acessório deixou tudo mais especial!",
+  "Detalhe de diva! Obrigada, Isabela!"
+ ],
+ "bg": [
+  "Que cenário lindo! Vamos gravar o clipe aqui?",
+  "Esse lugar é perfeito pra um show, Isabela!"
+ ],
+ "power": [
+  "Poder de idol, ativado! Vai, Isabela!",
+  "Eu sinto a energia dos fãs! Obrigada, Isabela!",
+  "Isabela, juntas, nós somos imbatíveis!"
+ ],
+ "save": [
+  "Entrei pra sua equipe! Obrigada, Isabela!",
+  "Mais uma guerreira na equipe da Isabela!"
+ ],
+ "rand": [
+  "Surpresa! Gostou de mim, Isabela?",
+  "Tcharam! Visual novinho pra você, Isabela!"
+ ],
+ "undo": [
+  "Voltei como eu estava!"
+ ],
  "combo": [
   "Cabelo e roupa combinando! Isabela, isso é nível estilista de idol!",
   "Tudo de uma cor só! Monocromático é super tendência, Isabela!",
@@ -46,6 +111,16 @@
   "Desafio sete: ataque relâmpago! Adagas, tênis e um olhar bem decidido!",
   "Desafio oito: capa de revista! Jaqueta cropped, visor e o cenário holograma!"
  ],
- "done": ["Desafio completo! Você é demais, Isabela!", "Conseguimos! Mais uma estrela pra você, Isabela!", "Perfeito! Isabela, você é a melhor estilista do K-pop!"],
- "all": ["Uau, Isabela! Você completou todos os desafios! Você é oficialmente a estilista número um das Guerreiras do K-pop!"]
+ "done": [
+  "Desafio completo! Você é demais, Isabela!",
+  "Conseguimos! Mais uma estrela pra você, Isabela!",
+  "Perfeito! Isabela, você é a melhor estilista do K-pop!"
+ ],
+ "all": [
+  "Uau, Isabela! Você completou todos os desafios! Você é oficialmente a estilista número um das Guerreiras do K-pop!"
+ ],
+ "eu": [
+  "Olha só, Isabela! Essa guerreira é igualzinha a você: tranças, olhos castanhos e esse sorriso lindo!",
+  "Eu sou a guerreira Isabela! A mais corajosa e sorridente do K-pop!"
+ ]
 }
