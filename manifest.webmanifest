@@ -1,0 +1,17 @@
+{
+  "name": "Guerreiras do K-Pop: edição da Isabela",
+  "short_name": "Guerreiras K-Pop",
+  "description": "Jogo de montar guerreiras idols do K-pop, feito para a Isabela.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#c9b6ff",
+  "theme_color": "#9b8cff",
+  "icons": [
+    {"src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

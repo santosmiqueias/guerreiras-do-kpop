@@ -1,0 +1,9 @@
+{
+  "appId": "com.isabela.guerreiraskpop",
+  "appName": "Guerreiras do K-Pop",
+  "webDir": "www",
+  "backgroundColor": "#c9b6ff",
+  "android": {
+    "backgroundColor": "#c9b6ff"
+  }
+}

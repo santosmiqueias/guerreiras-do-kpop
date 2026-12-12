@@ -1,0 +1,66 @@
+name: Gerar APK Android
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Instalar dependências
+        run: npm install
+
+      - name: Preparar arquivos do jogo
+        run: npm run preparar
+
+      - name: Criar projeto Android
+        run: npx cap add android
+
+      - name: Gerar ícones do app
+        run: npx capacitor-assets generate --android --iconBackgroundColor '#c9b6ff' --splashBackgroundColor '#c9b6ff'
+
+      - name: Tela em pé e cheia
+        run: |
+          perl -0pi -e 's/<activity(\s)/<activity android:screenOrientation="portrait"$1/' android/app/src/main/AndroidManifest.xml
+          grep -n "screenOrientation" android/app/src/main/AndroidManifest.xml
+
+      - name: Sincronizar
+        run: npx cap sync android
+
+      - name: Compilar APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Renomear APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk GuerreirasKPop-Isabela.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GuerreirasKPop-Isabela-apk
+          path: GuerreirasKPop-Isabela.apk
+
+      - name: Publicar nas Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: Guerreiras do K-Pop (versão ${{ github.run_number }})
+          body: Baixe o arquivo GuerreirasKPop-Isabela.apk e abra no celular Android para instalar.
+          files: GuerreirasKPop-Isabela.apk

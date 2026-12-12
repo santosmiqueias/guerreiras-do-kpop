@@ -2,15 +2,24 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guerreiras do K-Pop</title>
 <meta name="claude:search" content="Jogo de montar e vestir guerreiras idols de K-pop, em edição feita para a Isabela. A personagem anima, pisca, dança no ritmo da música e fala em voz alta com uma voz natural a cada escolha; há oito desafios de estilo que dão estrelas. Visual holográfico lilás, rosa e azul. Também chamado de dress-up, criador de personagem ou jogo de vestir.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fontes/fontes.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#9b8cff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-192.png">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(linear-gradient(160deg,#a9a6ff 0%,#f3b6e8 48%,#9cd6ff 100%),linear-gradient(160deg,#1d1846 0%,#3b1a5a 50%,#123a5c 100%));--panel:light-dark(#ffffffeb,#231a45f0);--ink:light-dark(#271a4f,#f1ecff);--soft:light-dark(#efeaff,#372a62);--line:light-dark(#d9d0fb,#4d3d80);--hot:#ff4fa8;--vio:#9b5cff;--acc:#ffe14d;--deep:#271a4f;--grad:linear-gradient(90deg,#ff4fa8,#9b5cff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+button{-webkit-user-select:none;user-select:none}
+button:active{transform:scale(.96)}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
 button{font:inherit;font-weight:900;color:var(--ink);cursor:pointer;border:0;border-radius:14px;min-height:44px;padding:8px 14px;background:var(--soft)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -31,7 +40,7 @@ main{max-width:1240px;margin:auto;padding:10px 16px 20px;display:grid;grid-templ
 @media(min-width:861px){.left{position:sticky;top:10px}}
 .stagewrap{position:relative;background:linear-gradient(#b7b0ff,#f5c3ea 55%,#a9dcff);border-radius:26px;overflow:hidden;box-shadow:6px 6px 0 #5b3fb0;border:3px solid #fff}
 #stage{display:block;width:100%;height:min(74vh,740px)}
-@media(max-width:860px){#stage{height:62vh}}
+@media(max-width:860px){#stage{height:44vh;height:44svh}.left{position:sticky;top:0;z-index:5;margin:0 -16px;padding:8px 16px 10px;background:light-dark(#d9c9ffe6,#2a1d55e6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.act button{min-height:40px;font-size:14px}#bub{font-size:13.5px}}
 #stage .chr{transform-box:view-box;transform-origin:150px 462px;animation:bob 2.6s ease-in-out infinite}
 #stage.beat .chr{animation-duration:.968s}
 @keyframes bob{50%{transform:translateY(-5px) scaleY(1.008)}}
@@ -535,6 +544,8 @@ $('#go').addEventListener('click',()=>{$('#hello').remove();draw();opts();cards(
 $('#hellochr').innerHTML=render(s,false);
 wasOk=CHAL[C.i]?CHAL[C.i].c.every(([,f])=>f()):false;
 draw();opts();cards();$('#go').focus();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.Capacitor)navigator.serviceWorker.register('sw.js').catch(()=>{});
+document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidden){ac.suspend();cur&&(()=>{try{cur.stop()}catch(e){}})()}else if(on)ac.resume()});
 }
 </script>
 </body>
