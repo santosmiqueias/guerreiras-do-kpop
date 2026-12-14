@@ -1,6 +1,6 @@
 {
  "greet": [
-  "Oi, Isabela! Que alegria ter você aqui! Este jogo foi feito especialmente pra você, com muito carinho. Aqui você vai montar guerreiras do K-pop, escolher roupas, cabelos e poderes, e cumprir desafios pra ganhar estrelas. E sabe de uma coisa? Tem até uma guerreira igualzinha a você! Vamos brincar?"
+  "Oi, Isabela! Que alegria ter você aqui! Este jogo foi feito especialmente pra você, com muito carinho. No estúdio, você monta guerreiras do K-pop com roupas, cabelos e poderes. Na passarela, você desfila e os jurados dão notas. E nas missões, você ganha estrelas e moedas. E sabe de uma coisa? Tem até uma guerreira igualzinha a você! Vamos brincar?"
  ],
  "voz": [
   "Oba! Voltei a falar com você, Isabela!"
@@ -122,5 +122,61 @@
  "eu": [
   "Olha só, Isabela! Essa guerreira é igualzinha a você: tranças, olhos castanhos e esse sorriso lindo!",
   "Eu sou a guerreira Isabela! A mais corajosa e sorridente do K-pop!"
+ ],
+ "volta": [
+  "Oi de novo, Isabela! Que saudade! Vamos brincar?",
+  "Isabela chegou! Agora sim a festa vai começar!"
+ ],
+ "toque": [
+  "Hihi! Faz cócegas, Isabela!",
+  "Vamos desfilar hoje, Isabela?",
+  "Eu adoro quando você me deixa linda!"
+ ],
+ "tema": [
+  "Tema do desfile: noite de gala! Capriche no visual elegante, Isabela!",
+  "Tema do desfile: show no palco! Quero luzes, microfone e muita energia!",
+  "Tema do desfile: caçadoras da lua! Visual de batalha pra uma missão noturna!",
+  "Tema do desfile: fofura total! Laços, brilhos e muito carinho!",
+  "Tema do desfile: estilo de rua! Um look descolado pra dançar na cidade!",
+  "Tema do desfile: tradição coreana! Que tal um hanbok e um leque?",
+  "Tema do desfile: festa brasileira! Verde e amarelo com alegria de K-pop!",
+  "Tema do desfile: futuro holográfico! Visor, brilho e cara de outro planeta!"
+ ],
+ "desfile": [
+  "Hora de desfilar! Os jurados estão de olho!",
+  "Luzes, câmera... passarela! Vamos lá!"
+ ],
+ "r1": [
+  "Primeiro lugar! Isabela, você é a melhor estilista do desfile!",
+  "Campeã! Os jurados amaram o seu look, Isabela!"
+ ],
+ "r2": [
+  "Segundo lugar! Foi por pouquinho, Isabela! Vamos de novo?"
+ ],
+ "r3": [
+  "Terceiro lugar! Tudo bem, Isabela, no próximo desfile a gente arrasa!"
+ ],
+ "compra": [
+  "Peça nova desbloqueada! Que estilo, Isabela!",
+  "Comprado! Mal posso esperar pra usar!"
+ ],
+ "moedas": [
+  "Faltam moedinhas! Ganhe mais no desfile e nas missões, Isabela!"
+ ],
+ "premio": [
+  "Seu presente do dia chegou! Moedinhas pra você, Isabela!"
+ ],
+ "nivel": [
+  "Subiu de nível! Isabela, você está ficando cada vez mais profissional!",
+  "Nível novo! Ganhamos moedas extras!"
+ ],
+ "foto": [
+  "Xis! Essa foto ficou linda no álbum!",
+  "Clique! Mais uma foto pro álbum da Isabela!"
+ ],
+ "tut": [
+  "Bem-vinda ao estúdio, Isabela! Aqui você escolhe a categoria: cabelo, rosto, roupa e muito mais.",
+  "Agora é só tocar numa peça pra me vestir. As peças com cadeado você compra com moedas!",
+  "E aqui do lado tem botões mágicos: visual surpresa, desfazer, modo poder e foto pro álbum!"
  ]
 }

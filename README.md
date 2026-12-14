@@ -2,12 +2,19 @@
 
 Jogo de montar e vestir guerreiras idols do K-pop, feito especialmente para a Isabela.
 
-- Escolha cabelo, rosto, roupa, calçado, arma, acessório e cenário
-- A guerreira pisca, dança no ritmo da música e mexe a boca enquanto fala
-- Voz neural em português (falas gravadas na pasta `voz/`), com balões de fala
-- 8 desafios de estilo que dão estrelas
-- Música animada criada no próprio navegador
-- Salve até 8 guerreiras na sua equipe
+Estrutura de jogo de moda profissional, inspirada em jogos de estilo como Covet Fashion, Dress Up Stylist,
+FashionVerse e K-pop Princess:
+
+- **Abertura e menu** com a guerreira no palco, nível, barra de experiência, moedas e estrelas
+- **Estúdio**: cabelo, rosto, roupa, calçado, arma, acessório e cenário, com guarda-roupa em gaveta
+- **Desfile**: sorteio de tema (8 temas), monte o look com dicas "★ tema" e desfile na passarela;
+  três juradas dão notas de Tema, Cores e Estilo, contra duas rivais que ficam mais fortes a cada nível
+- **Loja**: peças Raras, Épicas e Lendárias (como o Vestido de gala e a Passarela) compradas com moedas
+- **Missões**: 8 desafios de estilo que dão estrelas, moedas e experiência
+- **Prêmio diário** que cresce a cada dia seguido, e bônus ao subir de nível
+- **Álbum**: tire fotos dos looks (até 12) e baixe como imagem
+- Tutorial na primeira visita, efeitos sonoros, vibração e animações
+- A guerreira pisca, dança no ritmo da música e mexe a boca enquanto fala com voz neural em português
 
 Para jogar, sirva a pasta por HTTP (por exemplo, GitHub Pages) e abra o `index.html`.
 Aberto direto do disco, o navegador bloqueia os arquivos de voz e o jogo usa a voz do aparelho.

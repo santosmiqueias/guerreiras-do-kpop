@@ -9,7 +9,7 @@ import edge_tts
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, '..', 'voz')
 VOZ = 'pt-BR-ThalitaMultilingualNeural'
-ANIMADA = {'greet','power','combo','done','all','rand','save'}
+ANIMADA = {'greet','power','combo','done','all','rand','save','r1','nivel','premio','desfile','foto','compra','volta'}
 async def main():
     falas = json.load(open(os.path.join(AQUI, 'falas.json'), encoding='utf-8'))
     os.makedirs(SAIDA, exist_ok=True)
