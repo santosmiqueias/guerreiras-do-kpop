@@ -8,13 +8,13 @@ except ImportError: pass
 import edge_tts
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, '..', 'voz')
-VOZ = 'pt-BR-ThalitaMultilingualNeural'
+VOZ = 'pt-BR-FranciscaNeural'
 ANIMADA = {'greet','power','combo','done','all','rand','save','r1','nivel','premio','desfile','foto','compra','volta'}
 async def main():
     falas = json.load(open(os.path.join(AQUI, 'falas.json'), encoding='utf-8'))
     os.makedirs(SAIDA, exist_ok=True)
     for k, lista in falas.items():
-        rate, pitch = ('+14%', '+20Hz') if k in ANIMADA else ('+8%', '+14Hz')
+        rate, pitch = ('+8%', '+4Hz') if k in ANIMADA else ('+4%', '+0Hz')
         for i, txt in enumerate(lista):
             arq = os.path.join(SAIDA, f'{k}-{i}.mp3')
             if os.path.exists(arq) and '--tudo' not in sys.argv: continue
